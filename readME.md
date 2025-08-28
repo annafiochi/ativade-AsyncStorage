@@ -29,10 +29,10 @@ O **MeuAppStorage** é um aplicativo simples de lista de tarefas desenvolvido em
 ## Estrutura do Projeto
 MeuAppStorage 
 ├── App.js
-  ├── readME.md # Documentação do projeto 
-  ├── package.json # Dependências e scripts do projeto 
-  ├── babel.config.js # Configuração do Babel 
-  └── node_modules # Dependências instaladas
+  ├── readME.md 
+  ├── package.json 
+  ├── babel.config.js 
+  └── node_modules 
 
 ---
 
