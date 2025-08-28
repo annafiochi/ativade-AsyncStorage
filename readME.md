@@ -45,7 +45,7 @@ MeuAppStorage
 ### Passos
 1. Clone o repositório:
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone <https://github.com/annafiochi/ativade-AsyncStorage>
    cd MeuAppStorage
    npm install
    expo start
@@ -59,4 +59,3 @@ MeuAppStorage
 6. **Estilos**: Resumo das cores e design.
 7. **Autor e licença**: Informações sobre o criador e permissões.
 
-Você pode personalizar o arquivo conforme necessário.
