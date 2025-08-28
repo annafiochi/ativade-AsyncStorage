@@ -27,3 +27,31 @@ O **MeuAppStorage** é um aplicativo simples de lista de tarefas desenvolvido em
 ---
 
 ## Estrutura do Projeto
+MeuAppStorage ├── App.js # Arquivo principal do aplicativo ├── readME.md # Documentação do projeto ├── package.json # Dependências e scripts do projeto ├── babel.config.js # Configuração do Babel └── node_modules # Dependências instaladas
+
+---
+
+## Como Executar o Projeto
+
+### Pré-requisitos
+- Node.js instalado.
+- Expo CLI instalado globalmente (`npm install -g expo-cli`).
+
+### Passos
+1. Clone o repositório:
+   ```bash
+   git clone <URL_DO_REPOSITORIO>
+   cd MeuAppStorage
+   npm install
+   expo start
+
+### O que foi incluído:
+1. **Descrição do projeto**: Explica o propósito e as funcionalidades.
+2. **Funcionalidades**: Lista detalhada do que o aplicativo faz.
+3. **Tecnologias utilizadas**: Ferramentas e bibliotecas usadas.
+4. **Estrutura do projeto**: Organização dos arquivos.
+5. **Instruções de execução**: Passos para rodar o projeto localmente.
+6. **Estilos**: Resumo das cores e design.
+7. **Autor e licença**: Informações sobre o criador e permissões.
+
+Você pode personalizar o arquivo conforme necessário.
